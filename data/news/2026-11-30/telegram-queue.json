@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "titulo": "Na Black Friday, teve gente deixando um agente de IA gastar mais de US$ 10 mil",
+      "aconteceu": "Segundo a Stripe (empresa que processa pagamentos de boa parte das lojas online do mundo), a Black Friday foi o dia de maior uso de agentes de compra com IA. O volume de compras feitas por agentes subiu 36% sobre o recorde anterior, e um terço de quem usou nunca tinha usado antes.",
+      "significa": "Comprar por meio de um assistente de IA deixou de ser teste e virou hábito em data de pico. Quem vende online passa a ter um \"cliente\" que é um robô: ele lê descrição, preço e frete, e não se deixa levar por foto bonita. Quem usa agente para comprar precisa de limite de gasto e de confirmação acima de certo valor.",
+      "fonte": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "tags": [
+        "#IA",
+        "#Agentes",
+        "#Robótica",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "A IA acerta uma vez, mas erra quando precisa acertar 16 vezes seguidas",
+      "aconteceu": "O Google DeepMind testou 18 modelos de IA em tarefas simples do dia a dia. Os melhores acertam quase todo tipo de tarefa pelo menos uma vez, mas até o primeiro colocado falha quando precisa acertar a mesma coisa 16 vezes seguidas. A maior parte dos erros (73%) vem de \"enxergar\" imagens.",
+      "significa": "A demo que funcionou na reunião não prova que o processo vai funcionar todo dia. Antes de automatizar uma tarefa repetitiva, como ler nota fiscal, formulário ou print, rode a mesma tarefa dezenas de vezes e conte quantas deram certo.",
+      "fonte": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "tags": [
+        "#IA",
+        "#Google",
+        "#Investimento",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "Uma plataforma de criar app com IA vai fechar, e quem usava precisa tirar seus dados de lá",
+      "aconteceu": "A Rocket, startup indiana concorrente do Lovable e do Replit (sites onde você descreve um aplicativo em texto e a IA monta), vai encerrar as operações. Os investidores desistiram de uma rodada e o dinheiro em caixa dava para poucos meses, mesmo com apoio de fundos grandes como a Accel e a Salesforce Ventures.",
+      "significa": "Há centenas de ferramentas de IA novas, e muitas não vão sobreviver. Se o seu time montou um protótipo ou um sistema interno numa plataforma pequena, confira se dá para exportar o código e os dados, e faça isso antes de precisar.",
+      "fonte": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "tags": [
+        "#IA",
+        "#Investimento",
+        "#Desenvolvimento",
+        "#Startups",
+        "#Tecnologia"
+      ]
+    },
+    {
+      "titulo": "Quase 2 bilhões de logins e senhas ficaram expostos num banco de dados aberto",
+      "aconteceu": "Pesquisadores encontraram um banco de dados sem proteção, acessível a qualquer um na internet, com quase 2 bilhões de combinações de login e senha.",
+      "significa": "Quem repete a mesma senha em vários serviços é o alvo mais fácil, e a IA deixa barato fazer e-mail falso convincente para roubar acesso. Vale ligar a verificação em duas etapas nas contas da empresa (e-mail, banco, ferramentas de IA) e trocar senhas repetidas.",
+      "fonte": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "tags": [
+        "#IA",
+        "#Pesquisa",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    },
+    {
+      "titulo": "A China lançou uma IA de ponta treinada sem nenhum chip americano",
+      "aconteceu": "A China Mobile (maior operadora de celular da China) lançou o Xing4.1 Preview, um modelo de IA aberto (qualquer um pode baixar e rodar) treinado só com chips da Huawei, sem hardware ocidental. É feito para tarefas de escritório, programação e pesquisa.",
+      "significa": "As restrições dos EUA à venda de chips para a China estão perdendo força, e a oferta de IA barata e aberta tende a crescer. Para quem escolhe qual IA usar na empresa, é mais uma opção, mas modelo chinês pede cuidado extra com licença e com onde os dados vão parar.",
+      "fonte": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "tags": [
+        "#IA",
+        "#Hardware",
+        "#Desenvolvimento",
+        "#Robótica",
+        "#Pesquisa"
+      ]
+    },
+    {
+      "titulo": "Astrônomos amadores, com ajuda do Claude, acharam um possível planeta anão",
+      "aconteceu": "Astrônomos amadores, trabalhando junto com uma IA (o relato cita o Claude), identificaram um candidato a planeta anão. A Scientific American fez uma reportagem sobre o caso, que foi muito comentado entre programadores.",
+      "significa": "Gente sem formação de especialista está usando IA para chegar a resultados que antes exigiam um time de pesquisa. O ganho não vem da ferramenta sozinha, e sim de quem sabe fazer as perguntas certas e conferir as respostas.",
+      "fonte": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Pesquisa",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    }
+  ]
+}
