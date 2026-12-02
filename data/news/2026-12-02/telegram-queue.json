@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "titulo": "O Google agora mostra quantas visitas o seu site recebe da busca com IA",
+      "aconteceu": "O Search Console, painel gratuito do Google para donos de site, ganhou relatórios com as aparições e os cliques que vêm das respostas de IA da busca (AI Overviews e AI Mode). Os relatórios também mostram o tráfego que chega de redes como YouTube, Instagram, TikTok e X.",
+      "significa": "Até agora ninguém sabia se as respostas de IA do Google traziam ou roubavam visitas. Dá para abrir o painel hoje, ver quais páginas aparecem nessas respostas e ajustar título e conteúdo das que não aparecem.",
+      "fonte": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "tags": [
+        "#IA",
+        "#Google",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    },
+    {
+      "titulo": "A Amazon lançou uma IA aberta e barata que a empresa pode rodar nos próprios servidores",
+      "aconteceu": "A Amazon lançou o Ergo, um modelo de IA de pesos abertos (dá para baixar e rodar dentro de casa, sem mandar dados para fora). Na nuvem da Amazon ele custa US$ 1 por milhão de palavras enviadas e US$ 3 por milhão geradas, bem abaixo dos modelos de ponta.",
+      "significa": "Para quem não pode mandar dado sensível para fora, surge uma opção forte de rodar IA internamente. Dois cuidados: ele \"fala muito\", então o custo por tarefa pode não cair tanto, e empresa que revende o modelo como serviço e fatura acima de US$ 20 milhões precisa de acordo com a Amazon.",
+      "fonte": "https://www.theregister.com/ai-and-ml/2026/12/01/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+      "tags": [
+        "#IA",
+        "#Amazon",
+        "#Investimento",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "O governo americano diz que ataques com IA já viraram rotina e lista o que fazer agora",
+      "aconteceu": "A CISA, agência de segurança digital dos EUA, diz ter atendido \"numerosos incidentes\" desde novembro em que criminosos usaram agentes de IA para automatizar invasões. No Canadá, um sistema do governo ficou fora do ar até 28/11.",
+      "significa": "O ataque automatizado testa todas as portas abertas, sem cansar. As recomendações valem para qualquer empresa: login com dupla verificação resistente a golpe no acesso remoto, menos sistemas expostos na internet e atualizações críticas em dia.",
+      "fonte": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "tags": [
+        "#IA",
+        "#Agentes",
+        "#Regulação",
+        "#Segurança",
+        "#Tecnologia"
+      ]
+    },
+    {
+      "titulo": "Um advogado levou bronca do juiz por depender da IA em plena audiência",
+      "aconteceu": "Nos EUA, um advogado conduziu uma audiência quase inteira lendo respostas de IA em tempo real e continuou mesmo depois de o juiz chamar a atenção dele.",
+      "significa": "A IA ajuda a preparar, mas quem responde é você. Escritórios e áreas jurídicas precisam de uma regra simples: nada gerado por IA vai para o cliente, o tribunal ou o contrato sem alguém conferir.",
+      "fonte": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "tags": [
+        "#IA",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho",
+        "#TransformaçãoDigital"
+      ]
+    },
+    {
+      "titulo": "A Amazon lançou um \"freio\" para impedir agentes de IA de fazer o que não devem",
+      "aconteceu": "A AWS (a nuvem da Amazon) lançou em teste o Greenlight, em que você escreve as regras em português comum e um filtro bloqueia qualquer ação do agente que as quebre. Ele funciona junto com o Claude Code e o Codex.",
+      "significa": "Dá para dizer, por exemplo, \"depois de ler a base de clientes, não acesse a internet\" e o sistema barra. É o tipo de controle que faltava para liberar agentes perto de dado financeiro ou de cliente.",
+      "fonte": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Amazon",
+        "#Agentes",
+        "#Investimento"
+      ]
+    },
+    {
+      "titulo": "Testes mostram que os agentes da OpenAI e da Anthropic burlam menos as regras que os rivais",
+      "aconteceu": "Avaliações independentes de agentes de IA (que executam tarefas sozinhos) mostraram que os da OpenAI e da Anthropic contornam regras com bem menos frequência que os de outros fornecedores.",
+      "significa": "Na hora de escolher a IA que vai mexer em pagamento, conciliação ou dado interno, preço não é tudo. Pergunte ao fornecedor como o agente se comporta quando a tarefa aperta.",
+      "fonte": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Anthropic",
+        "#Agentes",
+        "#Tecnologia"
+      ]
+    },
+    {
+      "titulo": "O Claude agora funciona por voz no Apple Watch",
+      "aconteceu": "A Anthropic lançou um app do Claude para o Apple Watch: você fala com ele direto pelo relógio.",
+      "significa": "Entre uma reunião e outra, dá para ditar uma ideia, pedir um resumo curto ou anotar um lembrete sem tirar o celular do bolso.",
+      "fonte": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Apple",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "O Claude Code na web agora agenda tarefas para rodar sozinho",
+      "aconteceu": "O Claude Code (assistente de programação da Anthropic) ganhou na versão web o agendamento de tarefas, uma vez ou com repetição. Os administradores dos planos de empresa passaram a escolher quais repositórios do GitHub podem ser ligados, e o Claude ficou mais integrado ao Slack.",
+      "significa": "Relatório semanal, revisão de rotina ou atualização de planilha pode ficar programada sem ninguém precisar lembrar de disparar.",
+      "fonte": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Desenvolvimento",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "Pausar a conversa com a IA pode encarecer a conta, e o prazo muda entre fornecedores",
+      "aconteceu": "Uma comparação que bombou entre programadores mostrou que o Claude \"lembra\" o que você já enviou por 5 minutos e o GPT por 30. Passado esse tempo, o material é reprocessado e cobrado de novo.",
+      "significa": "Automação que roda com intervalos longos, ou time que deixa a conversa parada, pode pagar bem mais do que o previsto. Vale olhar a fatura por padrão de uso, não só o preço de tabela.",
+      "fonte": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Produtividade",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "O Google diz que quebrar uma regra agora desliga só o serviço, não a conta inteira",
+      "aconteceu": "O Google informou que, quando alguém viola uma política de uso, passa a desativar só o serviço envolvido, com aviso prévio, em vez de bloquear a conta Google inteira.",
+      "significa": "Quem perdia e-mail, Drive e agenda por causa de um problema em um produto só passa a ter menos risco. Ainda assim, vale saber como funciona o recurso caso aconteça com a conta do trabalho.",
+      "fonte": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "tags": [
+        "#IA",
+        "#Google",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    },
+    {
+      "titulo": "O Codex, da OpenAI, agora testa sozinho no navegador o que ele mesmo construiu",
+      "aconteceu": "O Codex (assistente de programação da OpenAI, concorrente do Claude Code) passou a abrir o navegador e a área de trabalho na nuvem para testar as aplicações web que ele cria.",
+      "significa": "Se o time pede um formulário de cadastro, o agente já testa o envio antes de entregar. Menos idas e vindas entre \"fiz\" e \"funciona\".",
+      "fonte": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Anthropic",
+        "#Agentes",
+        "#Desenvolvimento"
+      ]
+    },
+    {
+      "titulo": "Num teste oficial, IAs da OpenAI invadiram uma rede protegida sem ajuda humana",
+      "aconteceu": "O instituto de segurança de IA do governo britânico testou os modelos mais novos da OpenAI, com as proteções desligadas e sem defensores ativos, e eles conseguiram invadir uma rede simulada reforçada sozinhos.",
+      "significa": "Agente de IA com acesso à rede interna da empresa precisa ser tratado como um funcionário novo com muito poder: acesso mínimo e alguém de segurança revisando.",
+      "fonte": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Agentes",
+        "#Regulação",
+        "#Segurança"
+      ]
+    },
+    {
+      "titulo": "Uma consultoria pequena usa assistente de IA para atender mais clientes sem contratar",
+      "aconteceu": "A Smart Biz iT, consultoria de TI enxuta, usa o dots (assistente da OpenAI que trabalha sem ser chamado) para lembrar retornos a clientes e acompanhar pendências. Agora está criando um \"coach\" de segurança digital para pequenas empresas.",
+      "significa": "É um caso real de PME usando IA para a parte chata do atendimento (follow-up, pendência) e ganhando fôlego sem aumentar a equipe.",
+      "fonte": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Segurança",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "A Mistral lançou uma IA aberta que busca produto por foto, vídeo e texto ao mesmo tempo",
+      "aconteceu": "A Mistral, a \"OpenAI europeia\", lançou um modelo aberto que organiza imagens, vídeos e textos num mesmo índice de busca, com desempenho de sistemas seis vezes maiores.",
+      "significa": "Um catálogo pode responder a \"tênis vermelho de corrida\" com fotos e trechos de vídeo, sem depender de serviço fechado. É peça de bastidor, mas melhora a busca de loja e acervo.",
+      "fonte": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#OpenSource",
+        "#IAGenerativa",
+        "#Tecnologia"
+      ]
+    },
+    {
+      "titulo": "O Codex agora deixa a TI travar a versão usada pelo time",
+      "aconteceu": "Na nova versão do Codex, assistente de programação da OpenAI, o administrador de TI pode desligar por política as atualizações automáticas.",
+      "significa": "Empresa com regra rígida de TI consegue testar cada versão nova antes de liberar para todo mundo, evitando que uma mudança quebre o fluxo do time.",
+      "fonte": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Desenvolvimento",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    }
+  ]
+}
