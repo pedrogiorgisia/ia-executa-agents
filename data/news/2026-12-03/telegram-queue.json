@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "titulo": "O assistente que trabalha sozinho do ChatGPT agora vem no plano de US$ 20",
+      "aconteceu": "A OpenAI incluiu os dots no ChatGPT Plus, no mundo todo. São assistentes que acompanham seus aplicativos e cuidam de tarefas do dia a dia sem esperar você pedir. Antes, para uma pessoa física, só vinham no plano Pro, a partir de US$ 100 por mês.",
+      "significa": "Se você já paga o ChatGPT Plus, dá para testar hoje sem gastar mais. Comece com uma tarefa simples, como lembrar de cobrar um cliente que não respondeu, e revise com calma quais contas (e-mail, agenda, banco) você deixa ele acessar.",
+      "fonte": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Robótica",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "O Instagram vai esconder das recomendações a imagem realista de IA sem aviso",
+      "aconteceu": "A Meta passou a exigir o rótulo de IA também em fotos que parecem reais (antes valia para vídeo e áudio). Sem o rótulo, o post deixa de aparecer nas recomendações do Instagram, e o dono da conta é avisado de que o alcance caiu. Desenho, animação e pequenos retoques não precisam de rótulo.",
+      "significa": "Se a sua marca usa IA para criar foto de produto, de ambiente ou de pessoa, marque o rótulo antes de publicar. A regra prática da Meta: se alguém pode confundir com uma foto de verdade, precisa de aviso.",
+      "fonte": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "tags": [
+        "#IA",
+        "#Meta",
+        "#IAGenerativa",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "A Microsoft agora vende o Copilot para empresas que não usam o Office",
+      "aconteceu": "O Copilot Business pode ser contratado sozinho, sem a assinatura do Microsoft 365, e já se conecta ao Google Drive, às planilhas e à agenda do Google. Custa US$ 18 por pessoa ao mês no primeiro ano, para quem contratar até 31 de dezembro (o preço normal é US$ 21), com pagamento anual.",
+      "significa": "Quem trabalha com as ferramentas do Google ganhou mais uma opção para comparar com o ChatGPT e o Gemini. Teste com poucas pessoas antes de fechar o ano inteiro: sem o Microsoft 365, o Copilot não enxerga e-mails e reuniões da empresa da mesma forma.",
+      "fonte": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Google",
+        "#Microsoft",
+        "#Desenvolvimento"
+      ]
+    },
+    {
+      "titulo": "Um criminoso gastou cerca de US$ 3 por alvo, com IA, e juntou 737 mil cartões",
+      "aconteceu": "Pesquisadores acharam um servidor com 737 mil números de cartão roubados de empresas de pagamento, 185 mil deles com o código de segurança. O criminoso mandou um agente de IA procurar falhas em dezenas de empresas, ao custo médio de US$ 3 cada. A maioria das vítimas está na Europa, e ninguém testou se os cartões ainda funcionam.",
+      "significa": "Atacar ficou tão barato que empresa pequena também vira alvo. Se você vende online, pergunte ao seu meio de pagamento como ele protege os dados e não guarde número de cartão no seu sistema. Como cliente, use cartão virtual nas compras.",
+      "fonte": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+      "tags": [
+        "#IA",
+        "#Agentes",
+        "#Segurança",
+        "#Desenvolvimento",
+        "#Pesquisa"
+      ]
+    },
+    {
+      "titulo": "O Claude vai poder rodar dentro do prédio da empresa, sem os dados saírem",
+      "aconteceu": "A Amazon anunciou que grandes clientes poderão usar o Claude nos próprios centros de dados, em equipamentos que ela instala e administra. Segundo a empresa, nem a Amazon nem a Anthropic (dona do Claude) conseguem ver as perguntas, as respostas ou os arquivos.",
+      "significa": "Se a sua empresa barrou a IA porque os dados não podem sair de casa, essa objeção começa a cair. É solução para empresa grande, que precisa ter espaço e energia para o equipamento, mas vale levar ao jurídico e à TI na próxima conversa.",
+      "fonte": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Amazon",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "Obrigar o time a usar IA costuma dar errado: o problema é de organização",
+      "aconteceu": "Um artigo muito comentado entre profissionais de tecnologia analisa casos como o da Proton e o da Meta e conclui que ordem de cima para baixo gera resistência. O autor defende tratar a IA como qualquer tecnologia nova: mudar papéis e processos junto com a ferramenta.",
+      "significa": "Antes de cobrar uso, escolha um processo, veja onde o trabalho vai acumular depois que a IA acelerar uma etapa (na revisão, por exemplo) e combine quem faz o quê. Meta de quantidade de uso tende a gerar volume, não resultado.",
+      "fonte": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "tags": [
+        "#IA",
+        "#Meta",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    },
+    {
+      "titulo": "Dá para consultar e preparar o Salesforce conversando com o ChatGPT",
+      "aconteceu": "A OpenAI e a Salesforce (sistema de gestão de clientes) ampliaram a integração, ainda em versão de testes. O vendedor pergunta por voz o que mudou na conta de um cliente, e o assistente prepara a reunião, rascunha o retorno e avisa se surgir uma reclamação antes da conversa.",
+      "significa": "Se o seu time perde tempo juntando informação antes de cada reunião, vale pedir um teste com um ou dois vendedores. Deixe a decisão e o envio com a pessoa.",
+      "fonte": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    },
+    {
+      "titulo": "O governo dos EUA pede pressa para trocar a proteção que guarda dados sigilosos",
+      "aconteceu": "A NSA (agência de segurança americana) recomendou acelerar já a troca da criptografia, a tecnologia que embaralha senhas, mensagens e pagamentos. O motivo é o avanço da IA em matemática. Amazon, Apple, Google, Microsoft, OpenAI e Anthropic apoiaram o pedido. O próprio governo diz que não há ameaça imediata e generalizada.",
+      "significa": "Você não precisa trocar senha nem parar de usar o banco pelo celular. Para a empresa, o passo de agora é perguntar aos fornecedores de sistemas se eles já têm data para adotar a chamada criptografia pós-quântica.",
+      "fonte": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Anthropic",
+        "#Google",
+        "#Microsoft",
+        "#Apple",
+        "#Amazon",
+        "#Regulação"
+      ]
+    },
+    {
+      "titulo": "Um ataque com IA tirou do ar o sistema de benefícios do governo britânico",
+      "aconteceu": "O Reino Unido desligou serviços do departamento que paga aposentadorias e auxílios depois de um ataque que, segundo os ministros, usou ferramentas de IA. O governo diz não ter achado sinal de vazamento de dados e não deu prazo para tudo voltar.",
+      "significa": "O risco já constava no relatório anual do próprio departamento. Faça a pergunta na sua empresa: se o sistema principal cair por uma semana, como a gente atende, cobra e paga? Escreva esse plano antes de precisar dele.",
+      "fonte": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "tags": [
+        "#IA",
+        "#Regulação",
+        "#Segurança",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "A Zoho parou de formar programadores porque acha que não vai ter vaga",
+      "aconteceu": "A Zoho (empresa indiana de programas de gestão) mantém há mais de 20 anos uma escola própria, que costumava terminar em oferta de emprego. Agora ela não aceita novas turmas de programação e vai formar gente em equipamentos médicos, chips e robótica.",
+      "significa": "É um sinal concreto de mudança na porta de entrada da carreira de tecnologia. Se você contrata ou orienta alguém em início de carreira, vale priorizar quem combina tecnologia com conhecimento de um setor.",
+      "fonte": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+      "tags": [
+        "#IA",
+        "#Hardware",
+        "#Desenvolvimento",
+        "#Saúde",
+        "#Educação",
+        "#Robótica"
+      ]
+    },
+    {
+      "titulo": "O Canva cortou 85% do custo de uma tarefa de IA usando um modelo menor",
+      "aconteceu": "O Canva confere centenas de milhares de imagens por dia com IA. Em vez de pagar por uso a um modelo de ponta, treinou um modelo pequeno só para essa tarefa e passou a rodá-lo em máquinas alugadas por hora.",
+      "significa": "Tarefa repetitiva e em grande volume raramente precisa da IA mais cara. Liste o que a sua empresa faz milhares de vezes por mês com IA e peça ao time um teste com um modelo menor.",
+      "fonte": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+      "tags": [
+        "#IA",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho",
+        "#TransformaçãoDigital"
+      ]
+    },
+    {
+      "titulo": "Estudo com 2 mil pessoas: importa mais como você usa a IA do que quanto usa",
+      "aconteceu": "A Anthropic acompanhou cerca de 2 mil usuários do Claude. O tempo de uso quase não teve relação com o bem-estar. Quem usa a IA de propósito, para algo definido, relatou mais bem-estar do que quem usa por hábito ou se sente obrigado. O estudo mostra relação, não prova causa, e é da própria fabricante.",
+      "significa": "Na empresa, incentive o uso com objetivo claro (\"usar para montar a proposta\") em vez de cobrar presença na ferramenta. E pergunte ao time quem sente que está perdendo alguma habilidade.",
+      "fonte": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#Pesquisa",
+        "#Tecnologia",
+        "#Inovação"
+      ]
+    },
+    {
+      "titulo": "O botão de \"não gostei\" do Claude envia a conversa inteira para a fabricante",
+      "aconteceu": "Um usuário publicou o alerta depois de perguntar ao próprio Claude: ao avaliar uma resposta, a conversa completa fica guardada por até 5 anos e pode ser usada em pesquisa e treinamento, sem a identificação da conta. É o relato de um usuário, então confira a política de privacidade do seu plano.",
+      "significa": "Oriente o time a não clicar em avaliação (positiva ou negativa) em conversa que tenha dado de cliente, contrato ou número interno. Vale checar a mesma regra nas outras ferramentas de IA.",
+      "fonte": "https://news.ycombinator.com/item?id=50729939",
+      "tags": [
+        "#IA",
+        "#Anthropic",
+        "#LLM",
+        "#Segurança",
+        "#Pesquisa"
+      ]
+    },
+    {
+      "titulo": "Agora dá para travar o gasto mensal de cada projeto que usa a IA da OpenAI",
+      "aconteceu": "A OpenAI passou a aceitar um limite de gasto por mês em cada chave de acesso (a senha que liga um sistema da empresa à IA dela).",
+      "significa": "Se você tem um robô de atendimento ou uma automação ligada à OpenAI, peça a quem cuida dela para definir um teto. Evita conta surpresa quando algo dispara sem controle ou quando a chave vaza.",
+      "fonte": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "tags": [
+        "#IA",
+        "#OpenAI",
+        "#Produtividade",
+        "#Robótica",
+        "#Tecnologia"
+      ]
+    },
+    {
+      "titulo": "A nova voz do Google responde mais rápido e avisa quando vê algo mudar na câmera",
+      "aconteceu": "O Google lançou o Gemini 4 Live, que conversa por voz e começa a responder em cerca de 0,4 segundo. Ele também pode acompanhar a câmera ou a tela e falar por conta própria quando algo muda. Por enquanto está disponível para quem desenvolve aplicativos.",
+      "significa": "A pausa estranha do atendimento por voz com IA está sumindo. Se você testou um atendente virtual e desistiu pela demora, vale pedir ao fornecedor uma nova demonstração.",
+      "fonte": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "tags": [
+        "#IA",
+        "#Google",
+        "#Tecnologia",
+        "#Inovação",
+        "#FuturoDoTrabalho"
+      ]
+    }
+  ]
+}
